@@ -1,4 +1,4 @@
-**WELCOME TO SILVER CITY SURFERS WIKI**
+# WELCOME TO SILVER CITY SURFERS WIKI
 ***
 
 Silver City Surfers is a charity in Aberdeen which aims to help older people with modern technology, thereby reducing loneliness and isolation for those aged over 55 within the City of Aberdeen and the North East of Scotland. Volunteers provide free tutoring and support on all forms of modern technology (e.g. laptops, iPads & other tablets, smartphones, digital cameras, etc) through mentoring and one-to-one support sessions provided by experienced volunteers. It is important for us to make these sessions friendly and welcoming by providing regular social interaction – coffees and teas are offered thus creating the feel of an Internet Cafe.
