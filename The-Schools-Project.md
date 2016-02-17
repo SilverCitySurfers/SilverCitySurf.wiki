@@ -16,3 +16,5 @@ The objectives of this intergenerational project are:
 * to plan meaningful intergenerational activities that do not ‘make work’ for the schools, care homes, sheltered housing, agencies participating for SCS to provide technical support, if needed.
 
 * for participants to share their new-found skills.
+
+Keep updated with this intergenerational project by visiting our [The Schools Project Page](http://silvercitysurfers.co.uk/schools-project/).
