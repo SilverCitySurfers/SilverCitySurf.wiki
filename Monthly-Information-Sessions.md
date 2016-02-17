@@ -1,4 +1,4 @@
-## INFORMATION SESSIONS
+## Monthly Information Sessions
 ***
 
 
