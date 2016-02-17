@@ -11,6 +11,7 @@ This two year project aims to:
 
 Going Local is working with and setting up local groups within four areas of the City of Aberdeen:
 
-    Sheddocksley     Seaton      Aberdeen Health Village     Mastrick
+    **Sheddocksley**     **Seaton**      **Aberdeen Health Village**     **Mastrick**
+
 ***
 
