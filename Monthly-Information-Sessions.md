@@ -1,4 +1,6 @@
 ## INFORMATION SESSIONS
+***
+
 
 Silver City Surfers present monthly inspirational talks to generate interest in using the Internet amongst the elderly in the region. These talks are a very popular way of introducing often new concepts and aspects of computing and the Internet. These motivational talks occur on the second Monday of every month. 
 
